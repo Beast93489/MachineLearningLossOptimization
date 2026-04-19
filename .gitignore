@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Output images
+outputs/
+*.png
+*.jpg
+*.jpeg
+
+# Environments
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
