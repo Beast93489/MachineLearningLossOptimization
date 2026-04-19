@@ -23,7 +23,7 @@ We've added an interactive Streamlit dashboard to make it easy to experiment wit
 
 To launch the interactive dashboard, run:
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 This will automatically open a browser window displaying the UI. You can seamlessly switch between dynamically generated synthetic data and your own custom `.csv` data, tweak learning rates, and visually compare how fast Newton's Method converges compared to standard Gradient Descent!
